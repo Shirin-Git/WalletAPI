@@ -106,7 +106,7 @@ If the available balance is less than the requested amount, the transaction is r
 After running the application, Swagger UI is available at:
 
 
-https://localhost:<port>/swagger
+https://localhost:44354/swagger
 
 
 Replace <port> with the port number used by your application
